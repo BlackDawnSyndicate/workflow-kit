@@ -1,0 +1,1 @@
+- To ask another lane for something: `python -P {{ROOT}}\tools\inbox.py drop --from {{LANE}} --to <lane> --text "<their exact words first, then your framing>"`. If you can dispatch board-writer, its scoped mode (`scope={{LANE}}`) is an alternative. A drop is not a board row until the sole writer ingests it.

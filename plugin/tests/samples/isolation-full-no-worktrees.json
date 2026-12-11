@@ -1,0 +1,25 @@
+{
+  "root": "D:\\Work\\solo-full",
+  "date": "2026-10-13",
+  "levels": {
+    "mc-isolation": "full",
+    "mc-coordination": "lite",
+    "vr-verification": "lite",
+    "vr-state-protection": "n/a"
+  },
+  "lanes": [
+    {
+      "name": "devops",
+      "mode": "root"
+    },
+    {
+      "name": "docs",
+      "mode": "root"
+    },
+    {
+      "name": "visitor",
+      "mode": "read-only"
+    }
+  ],
+  "_comment": "mc-isolation asked at full but there is no worktree lane: the level stays full, nothing is degraded (nothing to integrate), no degraded Handoffs bullet (contract 7.1)."
+}

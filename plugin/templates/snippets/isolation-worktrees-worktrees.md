@@ -1,0 +1,3 @@
+- Worktrees exist ONLY for `worktree` lanes. {{WORKTREE_NOTE}}
+- WORKTREE CREATION RULE: the integrator ({{INTEGRATOR}}) creates a worktree, on a request {{REQ_FILED}}: `git -C {{ROOT}}\repo worktree add {{ROOT}}\wt-<lane> <lane>`. Builders never create their own.
+- INTEGRATE: {{INTEGRATE_NOTE}}

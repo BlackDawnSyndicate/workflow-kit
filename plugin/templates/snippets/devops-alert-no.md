@@ -1,0 +1,1 @@
+- On `state\ALERT.txt` (placed by hand; no tripwire is installed): write nothing, tell the user; clear it only after investigation.

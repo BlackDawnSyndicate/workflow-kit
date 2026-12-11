@@ -1,0 +1,1 @@
+Not installed (declined: {{COORD_CONSEQUENCE}}). There is no board, drop-box or board writer; requests between lanes go through the user. A live ping to a peer is a nudge, never a substitute for telling the user.

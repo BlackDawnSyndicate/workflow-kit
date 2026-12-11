@@ -1,0 +1,1 @@
+- You work in `{{ROOT}}\repo\` on the trunk (`{{TRUNK}}`), not in a branch or worktree of your own, and you never create a worktree or branch. Commit each edit the same turn; the integrator ({{INTEGRATOR}}) publishes.

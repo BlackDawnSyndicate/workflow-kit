@@ -1,0 +1,83 @@
+{
+  "manifest": 1,
+  "built_from_kit": "0.3.0",
+  "tools": [
+    {
+      "name": "board",
+      "file": "board.py",
+      "version": "0.1.0",
+      "purpose": "READ-ONLY parser for the request board (state\\BOARD.md): list, mine, audit. Never writes anything.",
+      "sha256": "38337165e9488a257f3d409ab894753d6832abf0f571fd577db70c150c8221b5"
+    },
+    {
+      "name": "board_add",
+      "file": "board_add.py",
+      "version": "0.1.0",
+      "purpose": "append NEW rows to the open table of a board from a JSON spec (the sanctioned new-row path).",
+      "sha256": "7f53130ff5aeba73dacc87ad36ae9603dfce0b0298512093935af7f28a9757ab"
+    },
+    {
+      "name": "board_apply",
+      "file": "board_apply.py",
+      "version": "0.1.0",
+      "purpose": "apply a small, explicit EDIT SPEC to a markdown board (BOARD.md / TESTBOARD.md); scripts become data.",
+      "sha256": "860f609259db1d3518386a7ff9ebb4615529d029972cc0de7c3d23fd4a5551b6"
+    },
+    {
+      "name": "guard",
+      "file": "guard.py",
+      "version": "0.1.0",
+      "purpose": "snapshot + retention + shrink guard for shared files outside git (replaces guard.sh; no bash needed).",
+      "sha256": "a9645a04157eec2e4ab627061e38c5e1d26779883fc5be55b06ae3c3e845c786"
+    },
+    {
+      "name": "inbox",
+      "file": "inbox.py",
+      "version": "0.1.0",
+      "purpose": "the drop-box: any chat, however it is attached, leaves a message for the sole board writer.",
+      "sha256": "c15ad07096d7900eee3ba4d94807b147b0b9c2475d91937762465de0e75f8f1b"
+    },
+    {
+      "name": "project",
+      "file": "project.py",
+      "version": "0.1.0",
+      "purpose": "the thing an attached chat runs first. Subcommands:",
+      "sha256": "58e7fa549380e88119dc276e35e209186602af496e0935675d07182e99ba97cd"
+    },
+    {
+      "name": "projectroot",
+      "file": "projectroot.py",
+      "version": "0.1.0",
+      "purpose": "shared helper for the project tools; imported by the sibling tools BY FILE PATH (not site-packages).",
+      "sha256": "0970fcc710f9d1cfb18e0ca6644a612fe4cd44113aa5550d2d1ad85bb3d0b495"
+    },
+    {
+      "name": "run_once",
+      "file": "run_once.py",
+      "version": "0.1.0",
+      "purpose": "run a ONE-OFF script so it cannot outlive its job or shadow anything.",
+      "sha256": "6f347bf6455af7b6dd9357fc5935d50021d90aab1a4aa7325751ea881a86bc9e"
+    },
+    {
+      "name": "safe_write",
+      "file": "safe_write.py",
+      "version": "0.1.0",
+      "purpose": "the ONLY sanctioned way for a script to overwrite a live shared file (compare-and-swap + write log).",
+      "sha256": "efe97fa3064b3c736c9d7080d72136a18a1307c2a7c01d6be840a517f6750adc"
+    },
+    {
+      "name": "scratch_audit",
+      "file": "scratch_audit.py",
+      "version": "0.1.0",
+      "purpose": "find the hazard that lets a leftover script overwrite a shared file. PROJECT-SCOPED by default.",
+      "sha256": "1c15134237229c4f25e387bcdbdd5f0a7b0710e3f9b0ae43c6c5363850716ce6"
+    },
+    {
+      "name": "tripwire",
+      "file": "tripwire.py",
+      "version": "0.1.0",
+      "purpose": "READ-ONLY tripwire for shared files outside git. One-shot, or --watch to keep running.",
+      "sha256": "b1d228bbf8300481140f587950b35349de56d18536c6c72514acb327f4d62982"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "project_name": "Acme Portal",
+  "purpose": "Customer portal for Acme: web API plus UI, shipped to customers.",
+  "slug": "acme",
+  "root": "D:\\Work\\acme",
+  "trunk": "master",
+  "date": "2026-10-13",
+  "profile": "multi-chat-shipping",
+  "profile_basis": "asked",
+  "live_env": "production Acme database and the deployed portal",
+  "build_reason": "Several chats edit API and UI in parallel and ship to customers; shared state needs protection.",
+  "levels": {
+    "mc-isolation": "full",
+    "mc-coordination": "full",
+    "vr-verification": "full",
+    "vr-state-protection": "full"
+  },
+  "scheduler": {
+    "authorized": "yes"
+  },
+  "answers": {
+    "parallel_chats": "yes (asked)",
+    "ships_to_others": "yes (asked)",
+    "live_environment": "yes (asked)",
+    "state_outside_git": "yes (asked)",
+    "stakes": "high (asked)"
+  },
+  "lanes": [
+    {
+      "name": "devops",
+      "kind": "devops",
+      "mode": "root"
+    },
+    {
+      "name": "standards",
+      "kind": "standards",
+      "mode": "root"
+    },
+    {
+      "name": "api",
+      "kind": "builder",
+      "mode": "worktree",
+      "subtree": "api\\"
+    },
+    {
+      "name": "ui",
+      "kind": "builder",
+      "mode": "worktree",
+      "subtree": "ui\\"
+    },
+    {
+      "name": "debugger",
+      "kind": "readonly",
+      "mode": "read-only",
+      "role": "triage / advisory"
+    },
+    {
+      "name": "visitor",
+      "kind": "visitor",
+      "mode": "read-only"
+    }
+  ],
+  "integrate_installed": false,
+  "preauth": [
+    {
+      "row": "initial-commit",
+      "by": "user via brief"
+    },
+    {
+      "row": "create-parent-folder",
+      "by": "user via brief"
+    }
+  ],
+  "parents_created": [
+    "D:\\Work"
+  ],
+  "_comment": "scheduler authorized yes WITHOUT a scheduler-commands-printed preauth row: R5/R11 derive the row (by user via brief)"
+}

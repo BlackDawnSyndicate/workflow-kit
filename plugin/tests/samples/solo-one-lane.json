@@ -1,0 +1,23 @@
+{
+  "root": "D:\\Work\\solo_notes",
+  "trunk": "main",
+  "date": "2026-10-13",
+  "levels": {
+    "mc-isolation": "n/a",
+    "mc-coordination": "n/a",
+    "vr-verification": "lite",
+    "vr-state-protection": "n/a"
+  },
+  "lanes": [
+    {
+      "name": "devops",
+      "mode": "root"
+    },
+    {
+      "name": "visitor",
+      "mode": "read-only"
+    }
+  ],
+  "integrate_installed": false,
+  "_comment": "one writing lane, no multi-chat module: R10 derives parallel_chats no, BUILD_REASON says one chat works at a time; also the 'last folder of <U>' R1 example"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "workflow-kit",
+  "version": "0.4.0-pilot",
+  "description": "Builder for self-contained multi-chat development projects: scaffolds an umbrella folder (orientation file, lane roles, board, state tools), then audits, upgrades and extends it. A built project works with this plugin deleted."
+}

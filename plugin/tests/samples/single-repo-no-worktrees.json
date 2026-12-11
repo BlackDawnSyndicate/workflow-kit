@@ -1,0 +1,56 @@
+{
+  "project_name": "Notes Tool",
+  "purpose": "Small personal notes CLI.",
+  "slug": "notes",
+  "root": "D:\\Work\\notes",
+  "trunk": "main",
+  "date": "2026-10-13",
+  "profile_basis": "inferred",
+  "live_env": "none",
+  "build_reason": "One editor plus a read-only reviewer; wants a board and a verified-build ledger without worktrees.",
+  "levels": {
+    "mc-isolation": "lite",
+    "mc-coordination": "full",
+    "vr-verification": "lite",
+    "vr-state-protection": "full"
+  },
+  "scheduler": {
+    "authorized": "lite-alt"
+  },
+  "answers": {
+    "parallel_chats": "no (brief)",
+    "ships_to_others": "no (inferred)",
+    "live_environment": "none (inferred)",
+    "state_outside_git": "no (inferred)",
+    "stakes": "low (inferred)"
+  },
+  "lanes": [
+    {
+      "name": "devops",
+      "kind": "devops",
+      "mode": "root"
+    },
+    {
+      "name": "app",
+      "kind": "builder",
+      "mode": "root",
+      "subtree": "app\\"
+    },
+    {
+      "name": "reviewer",
+      "kind": "readonly",
+      "mode": "read-only",
+      "role": "review / advisory"
+    },
+    {
+      "name": "visitor",
+      "kind": "visitor",
+      "mode": "read-only"
+    }
+  ],
+  "integrate_installed": false,
+  "declined": [
+    "qk-standards"
+  ],
+  "_comment": "parallel_chats given by the brief (no): R10 never overrides asked/brief, although coordination is full and several lanes exist"
+}

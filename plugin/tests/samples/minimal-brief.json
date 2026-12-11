@@ -1,0 +1,39 @@
+{
+  "root": "D:\\Work\\widget_shop",
+  "trunk": "master",
+  "date": "2026-10-13",
+  "levels": {
+    "mc-isolation": "lite",
+    "mc-coordination": "lite",
+    "vr-verification": "lite",
+    "vr-state-protection": "lite"
+  },
+  "lanes": [
+    {
+      "name": "devops",
+      "mode": "root"
+    },
+    {
+      "name": "web",
+      "mode": "worktree"
+    },
+    {
+      "name": "docs",
+      "mode": "root",
+      "subtree": "manual"
+    },
+    {
+      "name": "debugger",
+      "mode": "read-only"
+    },
+    {
+      "name": "visitor",
+      "mode": "read-only"
+    }
+  ],
+  "integrate_installed": false,
+  "declined": [
+    "qk-standards"
+  ],
+  "_comment": "minimal brief: every other value is derived by contract 2.4"
+}

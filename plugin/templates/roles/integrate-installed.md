@@ -1,0 +1,1 @@
+Integrate tool installed: `python -P {{ROOT}}\tools\integrate.py` (dry-run is the default; clean merges only; stops on any conflict). Run the dry-run, read the untracked list it prints, run it for real only on {{BOARD_OR_WORD}}. Never resolve a conflict for a lane.

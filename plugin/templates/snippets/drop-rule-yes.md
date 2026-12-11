@@ -1,0 +1,1 @@
+- Read-only chats file requests with `python -P {{ROOT}}\tools\inbox.py drop --from <lane> --to <lane-or-role> --text "..."`; the sole writer ingests them.

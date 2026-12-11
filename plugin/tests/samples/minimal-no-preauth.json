@@ -1,0 +1,25 @@
+{
+  "root": "D:\\Work\\quick-proto",
+  "date": "2026-10-13",
+  "levels": {
+    "mc-isolation": "lite",
+    "mc-coordination": "lite",
+    "vr-verification": "lite",
+    "vr-state-protection": "n/a"
+  },
+  "lanes": [
+    {
+      "name": "devops",
+      "mode": "root"
+    },
+    {
+      "name": "web",
+      "mode": "worktree"
+    },
+    {
+      "name": "visitor",
+      "mode": "read-only"
+    }
+  ],
+  "_comment": "the smallest brief with NO preauth and no trunk: nothing is committed, no worktree is created (the no-commit handoff lists the commands), the trunk is detected after git init, integrate_installed defaults to false."
+}

@@ -1,0 +1,30 @@
+{
+  "project_name": "Relay Desk",
+  "purpose": "Two builder chats and a reviewer sharing one trunk and one request board; rules for state files, no state tools.",
+  "slug": "relay",
+  "root": "D:\\Work\\relay-desk",
+  "trunk": "main",
+  "date": "2026-10-13",
+  "profile": "small-team",
+  "profile_basis": "asked",
+  "levels": {
+    "mc-isolation": "lite",
+    "mc-coordination": "lite",
+    "vr-verification": "lite",
+    "vr-state-protection": "lite"
+  },
+  "lanes": [
+    {"name": "devops", "mode": "root"},
+    {"name": "front", "mode": "worktree"},
+    {"name": "back", "mode": "root", "subtree": "server"},
+    {"name": "reviewer", "mode": "read-only", "role": "review / advisory"},
+    {"name": "visitor", "mode": "read-only"}
+  ],
+  "preauth": [
+    {"row": "initial-commit", "by": "user"},
+    {"row": "session-start-hook", "by": "user"}
+  ],
+  "integrate_installed": false,
+  "declined": ["qk-standards"],
+  "_comment": "mc-coordination lite plus vr-state-protection lite (a legal small-team combination, contract 6.1 presets): the board tools and safe_write.py exist through coordination; tripwire, guard, run_once and scratch_audit do not exist at lite, so the text says detection is by hand."
+}

@@ -1,0 +1,27 @@
+{
+  "project_name": "Field Journal",
+  "purpose": "One person, one chat at a time: a journal tool with a verified-build ledger.",
+  "slug": "journal",
+  "root": "D:\\Work\\field-journal",
+  "trunk": "main",
+  "date": "2026-10-13",
+  "profile": "solo",
+  "profile_basis": "asked",
+  "levels": {
+    "mc-isolation": "n/a",
+    "mc-coordination": "n/a",
+    "vr-verification": "lite",
+    "vr-state-protection": "n/a"
+  },
+  "lanes": [
+    {"name": "devops", "mode": "root"},
+    {"name": "journal", "mode": "root", "subtree": "src"},
+    {"name": "visitor", "mode": "read-only"}
+  ],
+  "preauth": [
+    {"row": "initial-commit", "by": "user"}
+  ],
+  "integrate_installed": false,
+  "declined": ["mc-isolation", "mc-coordination", "vr-state-protection", "qk-standards"],
+  "_comment": "solo with mc-coordination n/a and a builder lane: no board, no BOARD.md / BOARD_ARCHIVE.md, no inbox, no board-writer, no board/inbox/write tools; only project.py and projectroot.py. Every document must say so instead of naming a missing tool."
+}

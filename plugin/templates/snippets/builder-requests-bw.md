@@ -1,0 +1,2 @@
+- Requests to others: file on the board (through board-writer scoped mode if you can dispatch it, otherwise `inbox.py drop`). Cite `R-NNN \`name\``.
+- Inbox check at session start and before handing off: `python -P {{ROOT}}\tools\board.py mine {{LANE}}`; never leave a row addressed to you silently OPEN.

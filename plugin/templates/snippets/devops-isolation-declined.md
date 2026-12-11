@@ -1,0 +1,1 @@
+- mc-isolation is declined: no lane branches and no worktrees. Every writing lane commits straight to the trunk (`{{TRUNK}}`) in `{{ROOT}}\repo\`, each edit the same turn, and only you publish. Create no worktree or lane branch unless the user asks for isolation.

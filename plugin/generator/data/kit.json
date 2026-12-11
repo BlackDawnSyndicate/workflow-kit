@@ -1,0 +1,79 @@
+{
+  "_comment": "The ONE copy of the shared kit data (contract 2.4, 2.6, 6.1, 7, 7.1). Read by generator/kitgen.py, tests/render_check.py and tests/build_check.py; nothing else keeps a copy of these tables.",
+  "modules": ["mc-isolation", "mc-coordination", "vr-verification", "vr-state-protection"],
+  "decline_order": ["mc-isolation", "mc-coordination", "vr-verification", "vr-state-protection", "qk-standards"],
+  "levels": ["lite", "full", "n/a"],
+  "presets": [
+    {"name": "solo", "levels": [["n/a"], ["n/a"], ["lite"], ["n/a", "lite"]]},
+    {"name": "small-team", "levels": [["lite"], ["n/a", "lite"], ["lite"], ["n/a", "lite"]]},
+    {"name": "multi-chat-shipping", "levels": [["full"], ["lite", "full"], ["full"], ["lite", "full"]]}
+  ],
+  "degraded": [
+    {"module": "mc-isolation", "level": "full", "missing": "integrate.py; merge-runner agent",
+     "missing_if_integrate_installed": "merge-runner agent", "only_if": "worktree-lane",
+     "handoff_substitute": "`{integrator}` integrates by hand per its charter"},
+    {"module": "vr-verification", "level": "full", "missing": "release-warden agent; testtube agent",
+     "handoff_substitute": "`{integrator}` keeps TESTED.md by hand; no TESTBOARD.md is created"}
+  ],
+  "shipped": {
+    "mc-isolation": {"lite": "rule blocks", "full": "rule blocks"},
+    "mc-coordination": {"lite": "board.py, board_add.py, board_apply.py, inbox.py, safe_write.py, board template",
+                        "full": "board.py, board_add.py, board_apply.py, inbox.py, safe_write.py, board template, board-writer agent"},
+    "vr-state-protection": {"lite": "rule blocks",
+                            "full": "safe_write.py, run_once.py, scratch_audit.py, tripwire.py, guard.py"},
+    "vr-verification": {"lite": "TESTED.md, CONTRIBUTING.md, VERSION, CHANGELOG.md",
+                        "full": "TESTED.md, CONTRIBUTING.md, VERSION, CHANGELOG.md"}
+  },
+  "consequence": {
+    "mc-isolation": "chats can overwrite each other's files; no branch or worktree separation",
+    "mc-coordination": "requests between chats are untracked and get lost",
+    "vr-verification": "no known-good ledger; nothing to roll back to",
+    "vr-state-protection": "shared files outside git have no snapshot, tripwire or compare-and-swap writes; a stale overwrite goes unnoticed",
+    "qk-standards": "conventions are not written in one owned document and drift between lanes"
+  },
+  "tools": {
+    "core": ["projectroot.py", "project.py"],
+    "by_module": {
+      "mc-coordination": {"lite": ["board.py", "board_add.py", "board_apply.py", "inbox.py", "safe_write.py"],
+                          "full": ["board.py", "board_add.py", "board_apply.py", "inbox.py", "safe_write.py"]},
+      "vr-state-protection": {"full": ["safe_write.py", "run_once.py", "scratch_audit.py", "tripwire.py", "guard.py"]}
+    },
+    "all": ["board.py", "board_add.py", "board_apply.py", "guard.py", "inbox.py", "project.py", "projectroot.py", "run_once.py",
+            "safe_write.py", "scratch_audit.py", "tripwire.py"]
+  },
+  "not_installed_suffix": "(?:[ ]\\(not installed\\)|:[ ]not installed)",
+  "not_installed_comment": "A kit tool name `<tool>.py` may appear in a rendered project file only when the tool is installed in tools\\, or when it is immediately followed by ` (not installed)` or `: not installed` (this one pattern, read by kitgen, render_check and build_check).",
+  "answer_keys": ["parallel_chats", "ships_to_others", "live_environment", "state_outside_git", "stakes"],
+  "answer_values": {
+    "parallel_chats": ["yes", "no"], "ships_to_others": ["yes", "no"], "live_environment": ["yes", "none"],
+    "state_outside_git": ["yes", "no"], "stakes": ["low", "medium", "high"]
+  },
+  "answer_defaults": {
+    "parallel_chats": "no", "ships_to_others": "no", "live_environment": "none", "state_outside_git": "no", "stakes": "low"
+  },
+  "answer_sources": ["asked", "brief", "inferred"],
+  "preauth_rows": ["initial-commit", "git-local-identity", "create-parent-folder", "scheduler-commands-printed", "session-start-hook"],
+  "preauth_by": ["user", "user via brief"],
+  "scheduler_authorized": ["yes", "no", "lite-alt"],
+  "scheduler_states": ["none", "unregistered-commands-printed", "registered"],
+  "scope_labels": [
+    "scheduled task {slug}-BoardWatch", "SessionStart comfort hook", "~\\.claude, plugin enablement, cross-project hub",
+    "local git identity in repo\\, state\\, tools\\", "initial commit + worktrees", "own git repos state\\.git and tools\\.git",
+    "parent folders of {root}", "plugin independence"
+  ],
+  "lane_modes": ["worktree", "root", "read-only"],
+  "lane_kinds": {
+    "devops": {"mode": ["root"], "role_template": "devops.md", "role": "integrator/publisher"},
+    "standards": {"mode": ["root"], "role_template": "standards.md", "role": "owner of STANDARDS.md"},
+    "builder": {"mode": ["worktree", "root"], "role_template": "builder.md"},
+    "readonly": {"mode": ["read-only"], "role_template": "visitor.md", "role": "triage / advisory"},
+    "visitor": {"mode": ["read-only"], "role_template": "visitor.md", "role": "default for unnamed or attached chats"}
+  },
+  "lane_kind_by_name": {"devops": "devops", "standards": "standards", "visitor": "visitor"},
+  "kit_only_pattern": "BUILT-PROJECT-CONTRACT|INSTALL-SCOPES|START-HERE|PILOT-FINDINGS|CATALOG\\.md",
+  "optional_agents": [
+    {"key": "backport-scout", "label": "backport-scout", "when": "after a feature or fix in one lane, sweep the other lanes for what should propagate"},
+    {"key": "oracle", "label": "oracle (bug library)", "when": "record a bug the moment it is seen; consult before risky edits"},
+    {"key": "chef", "label": "cookbook/chef", "when": "before building something new, ask for a known shape"}
+  ]
+}

@@ -1,0 +1,1 @@
+- Before ANY write to `state\` or a shared doc: `python -P {{ROOT}}\tools\tripwire.py --check` (or look for `state\ALERT.txt`). If it exists: write nothing; tell devops/the user.

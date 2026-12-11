@@ -1,0 +1,1 @@
+- To ask another lane for something: tell the user in chat (no board or drop-box is installed).

@@ -1,0 +1,2 @@
+- You never create a worktree or branch yourself. If yours is missing, {{ASK_INTEG}}; {{INTEGRATOR}} creates it with `git -C {{ROOT}}\repo worktree add {{ROOT}}\wt-<lane> <lane>`.
+- Adopt = merge the trunk into YOUR branch. Contribute = ask the integrator ({{INTEGRATOR}}) to merge; you never merge into the trunk.

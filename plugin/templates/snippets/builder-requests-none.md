@@ -1,0 +1,1 @@
+- Requests to others: ask the user (no board or drop-box is installed).

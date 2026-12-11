@@ -1,0 +1,5 @@
+integrate tool not installed (degraded). Integrate by hand with this recipe; read before you write, abort rather than resolve. If this project has no worktree lanes there is nothing to adopt: root lanes commit straight to `{{TRUNK}}`. Otherwise:
+1. Survey: `git -C {{ROOT}}\repo worktree list`; `git -C {{ROOT}}\repo status --short` (uncommitted TRACKED changes in the trunk checkout block a merge: commit them or stop); per lane `git -C {{ROOT}}\wt-<lane> status --short` and print its untracked files. Never `git add -A`.
+2. Adopt the trunk into each lane (clean worktrees only): `git -C {{ROOT}}\wt-<lane> merge {{TRUNK}}`. Conflict: `git -C {{ROOT}}\wt-<lane> merge --abort`, report the files, move on.
+3. Merge a lane into the trunk ONLY on {{BOARD_OR_WORD}}, after step 2 for that lane: `git -C {{ROOT}}\repo merge <lane>`. Conflict: `git -C {{ROOT}}\repo merge --abort`, report, stop.
+4. Report what is IN each merge: `git -C {{ROOT}}\repo log --oneline <before>..{{TRUNK}}` plus the CHANGELOG lines.

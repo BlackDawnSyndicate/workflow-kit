@@ -1,0 +1,28 @@
+{
+  "project_name": "Ledger Notes",
+  "purpose": "Small team notes app: one worktree lane for the app, in-house only.",
+  "slug": "ledger",
+  "root": "D:\\Work\\ledger-notes",
+  "trunk": "main",
+  "date": "2026-10-13",
+  "profile": "small-team",
+  "profile_basis": "asked",
+  "levels": {
+    "mc-isolation": "lite",
+    "mc-coordination": "lite",
+    "vr-verification": "lite",
+    "vr-state-protection": "n/a"
+  },
+  "lanes": [
+    {"name": "devops", "mode": "root"},
+    {"name": "app", "mode": "worktree"},
+    {"name": "visitor", "mode": "read-only"}
+  ],
+  "preauth": [
+    {"row": "initial-commit", "by": "user"},
+    {"row": "git-local-identity", "by": "user"}
+  ],
+  "integrate_installed": false,
+  "declined": ["vr-state-protection", "qk-standards"],
+  "_comment": "the profile of the field bug: small-team with coordination lite and state protection n/a, no standards lane, one worktree lane. Lite coordination installs the full board tool set (board, board_add, board_apply, inbox, safe_write) but no board-writer agent; no tripwire/guard/run_once/scratch_audit anywhere in the text."
+}

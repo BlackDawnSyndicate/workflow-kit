@@ -1,0 +1,1 @@
+- Request board: not installed (mc-coordination n/a); there is no board or drop-box, so requests between lanes go through the user. Rules: `repo\COORDINATION.md`.

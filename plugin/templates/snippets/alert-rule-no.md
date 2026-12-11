@@ -1,0 +1,1 @@
+- Before ANY write to `state\` or a shared doc: look for `state\ALERT.txt` by hand (no tripwire is installed, so nothing raises it; a person may). If it exists: write nothing; tell devops/the user.

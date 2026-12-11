@@ -1,0 +1,1 @@
+- Board and drop-box: not installed (mc-coordination n/a); requests reach you from the user.

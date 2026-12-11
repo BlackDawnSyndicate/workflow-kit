@@ -1,0 +1,85 @@
+{
+  "project_name": "Harbor Billing",
+  "purpose": "Invoicing platform: API, web UI and docs, shipped to paying customers.",
+  "slug": "harbor",
+  "root": "D:\\Work\\harbor-billing",
+  "trunk": "main",
+  "date": "2026-10-13",
+  "profile": "multi-chat-shipping",
+  "profile_basis": "brief",
+  "live_env": "production billing database and the hosted invoice portal",
+  "levels": {
+    "mc-isolation": "full",
+    "mc-coordination": "full",
+    "vr-verification": "full",
+    "vr-state-protection": "full"
+  },
+  "lanes": [
+    {
+      "name": "devops",
+      "mode": "root"
+    },
+    {
+      "name": "standards",
+      "mode": "root"
+    },
+    {
+      "name": "api",
+      "mode": "worktree",
+      "subtree": "services\\api"
+    },
+    {
+      "name": "web",
+      "mode": "worktree"
+    },
+    {
+      "name": "mobile",
+      "mode": "worktree",
+      "subtree": "apps\\mobile\\"
+    },
+    {
+      "name": "docs",
+      "mode": "root",
+      "subtree": "manual"
+    },
+    {
+      "name": "debugger",
+      "mode": "read-only"
+    },
+    {
+      "name": "reviewer",
+      "mode": "read-only",
+      "role": "review / advisory"
+    },
+    {
+      "name": "visitor",
+      "mode": "read-only"
+    }
+  ],
+  "integrate_installed": false,
+  "answers": {
+    "ships_to_others": "yes (brief)",
+    "live_environment": "yes (brief)",
+    "stakes": "high (brief)"
+  },
+  "scheduler": {
+    "authorized": "yes",
+    "state": "registered"
+  },
+  "preauth": [
+    {
+      "row": "initial-commit",
+      "by": "user via brief"
+    },
+    {
+      "row": "git-local-identity",
+      "by": "user via brief"
+    },
+    {
+      "row": "session-start-hook",
+      "by": "user via brief"
+    }
+  ],
+  "commit_trailer": "Co-Authored-By: Harbor Bot <bot@harbor.example>",
+  "_comment": "many lanes: three worktree lanes, root builder, standards owner, two named read-only lanes; vr-verification full is degraded; scheduler registered by the user; SessionStart hook; commit trailer; parallel_chats and state_outside_git derived (R10)."
+}

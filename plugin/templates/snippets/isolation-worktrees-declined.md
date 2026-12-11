@@ -1,0 +1,2 @@
+- Worktrees: none. mc-isolation is declined, so no `worktree` lane exists and none is created. {{WORKTREE_NOTE}}
+- INTEGRATE: {{INTEGRATE_NOTE}}

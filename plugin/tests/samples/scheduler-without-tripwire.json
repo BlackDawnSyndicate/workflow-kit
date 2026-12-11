@@ -1,0 +1,46 @@
+{
+  "root": "D:\\Work\\acme-widgets",
+  "trunk": "master",
+  "date": "2026-10-13",
+  "levels": {
+    "mc-isolation": "lite",
+    "mc-coordination": "lite",
+    "vr-verification": "lite",
+    "vr-state-protection": "lite"
+  },
+  "lanes": [
+    {
+      "name": "devops",
+      "mode": "root"
+    },
+    {
+      "name": "web",
+      "mode": "worktree"
+    },
+    {
+      "name": "docs",
+      "mode": "root",
+      "subtree": "manual"
+    },
+    {
+      "name": "debugger",
+      "mode": "read-only"
+    },
+    {
+      "name": "visitor",
+      "mode": "read-only"
+    }
+  ],
+  "integrate_installed": false,
+  "declined": [
+    "qk-standards"
+  ],
+  "_comment": "task requested but vr-state-protection is lite: tripwire.py not installed, so no row, no commands, a Handoffs bullet; also R1 on a hyphenated folder, live env without patterns",
+  "scheduler": {
+    "authorized": "yes"
+  },
+  "live_env": "production widget database",
+  "answers": {
+    "live_environment": "yes (brief)"
+  }
+}

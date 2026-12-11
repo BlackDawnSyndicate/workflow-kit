@@ -1,0 +1,2 @@
+- There are no lane branches to merge: root lanes commit straight to the trunk (`{{TRUNK}}`) in `{{ROOT}}\repo\`, each edit the same turn, and only you publish.
+- No `worktree` lane exists, so you create no worktree. If the user adds one: record the lane in the lane table and in `state\PIPELINE.state.md`, then `git -C {{ROOT}}\repo worktree add {{ROOT}}\wt-<lane> -b <lane>` (a sibling of `repo`, never inside it; needs a commit on the trunk).

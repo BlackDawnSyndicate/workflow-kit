@@ -1,0 +1,1 @@
+- State writes only through {{STATE_WRITE_TOOLS}} (compare-and-swap with expected sha; logged). Never a bare redirect, never from a remembered copy.

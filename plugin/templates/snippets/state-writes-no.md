@@ -1,0 +1,1 @@
+- No state-write tool is installed: change a `state\` file only by hand, after re-reading it, never from a remembered copy and never with a bare redirect.

@@ -1,0 +1,1 @@
+- Board `{{ROOT}}\state\BOARD.md` (read via `board.py`, never edited by you); tools `{{ROOT}}\tools\`

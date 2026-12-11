@@ -1,0 +1,2 @@
+- Chats coordinate through the trunk; never read another chat's in-progress branch. "Merge main" in a lane chat means INTO its own branch; only you publish.
+- Worktrees: YOU create them, builders never do. On a request ({{REQ_FILED_DROP}}) for a `worktree` lane: `git -C {{ROOT}}\repo worktree add {{ROOT}}\wt-<lane> <lane>` (if the branch does not exist yet, `... worktree add {{ROOT}}\wt-<lane> -b <lane>`; worktrees are siblings of `repo`, never inside it, and need a commit on the trunk). `git -C {{ROOT}}\repo worktree list` shows what exists.

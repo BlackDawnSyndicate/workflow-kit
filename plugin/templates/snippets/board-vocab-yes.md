@@ -1,0 +1,1 @@
+- Request/board: `state\BOARD.md`, 9 columns (ID, Name, From, To, Urgency, Ask, Why, Status, Notes). Cite rows as R-050 `kebab-name` + a one-line gloss. Rows go to a chat/role, never a subagent. Rules: `repo\COORDINATION.md`.

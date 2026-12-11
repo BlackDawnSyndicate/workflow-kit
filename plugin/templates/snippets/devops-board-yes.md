@@ -1,0 +1,1 @@
+- Board: you may curate (audit, dedupe, archive sweep) and ingest drops: `inbox.py plan --json` (its `rows_spec` is a ready board_add spec; save it to a file), then `board_add.py BOARD SPEC.json --who {{LANE}}`, then `inbox.py done <file>` per drop (note/relay items are placed by hand).{{BW_DISPATCH}}

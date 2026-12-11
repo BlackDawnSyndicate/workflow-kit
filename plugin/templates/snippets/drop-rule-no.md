@@ -1,0 +1,1 @@
+- Read-only chats report to the user in chat (no drop-box is installed).
